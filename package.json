@@ -1,0 +1,17 @@
+{
+  "name": "qtj-electron-win7",
+  "version": "1.0.0",
+  "main": "main/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron .",
+    "pack": "electron-builder --win --ia32"
+  },
+  "author": "qintj",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^22.3.27",
+    "electron-builder": "^24.2.1"
+  }
+}

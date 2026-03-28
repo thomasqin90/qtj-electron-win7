@@ -1,0 +1,33 @@
+# Electron 22 + Win7 专用配置
+appId: com.qtj.app
+productName: Win7工具
+copyright: Copyright © 2026
+
+# 输出目录
+directories:
+  output: dist
+
+# 基础配置
+compression: maximum
+asar: true
+
+# Windows 配置
+win:
+  icon: build/icon.ico
+  target: nsis
+  requestedExecutionLevel: asInvoker  # Win7 权限兼容
+
+# 安装包配置
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Win7工具
+  uninstallDisplayName: Win7工具卸载
+
+# 不需要打包的文件
+files:
+  - "!node_modules/**/*"
+  - "!package-lock.json"
+  - "!README.md"
